@@ -1,0 +1,22 @@
+<div class="list-container">
+  <h3>Lista elementów</h3>
+
+  <input
+    type="text"
+    [(ngModel)]="newItem"
+    placeholder="Wpisz tekst"
+  />
+
+  <button (click)="addItem()">Dodaj</button>
+
+  <ul *ngIf="items.length > 0; else empty">
+    <li *ngFor="let item of items; index as i">
+      {{ item }}
+      <a href="#" (click)="removeItem(i)">usuń</a>
+    </li>
+  </ul>
+
+  <ng-template #empty>
+    <p>Lista jest pusta.</p>
+  </ng-template>
+</div>

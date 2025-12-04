@@ -1,0 +1,13 @@
+<div class="random-card">
+  <p>Max: {{ max }}</p>
+
+  <p *ngIf="value !== null">
+    Wylosowano: <strong>{{ value }}</strong>
+  </p>
+
+  <p *ngIf="value !== null" [ngClass]="{ 'low': isLow, 'high': !isLow }">
+    {{ comment }}
+  </p>
+
+  <button (click)="generate()">Generuj</button>
+</div>

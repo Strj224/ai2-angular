@@ -1,0 +1,20 @@
+.random-card {
+  border: 1px solid #ccc;
+  padding: 8px;
+  margin: 8px 0;
+  border-radius: 6px;
+}
+
+.low {
+  color: green;
+  font-weight: bold;
+}
+
+.high {
+  color: red;
+  font-weight: bold;
+}
+
+button {
+  margin-top: 8px;
+}
